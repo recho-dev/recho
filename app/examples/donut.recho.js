@@ -15,9 +15,9 @@
  * =                      Donut, Donut, and Donut!!!                          =
  * ============================================================================
  *
- * > This first donut code is ported from https://www.a1k0n.net/js/donut.js, 
- * > the original author is Alex Naka, please refer to the original post for 
- * > more math details: https://www.a1k0n.net/2011/07/20/donut-math.html
+ * > This first donut code is ported from https://www.a1k0n.net/js/donut.js,
+ * > the original author is Andy Sloane, please refer to the original post
+ * > for more math details: https://www.a1k0n.net/2011/07/20/donut-math.html
  *
  * In this example, we draw a donut by a "donut" code, and the code for
  * formatting the "donut" code is also a "donut" code. So, there are three 
